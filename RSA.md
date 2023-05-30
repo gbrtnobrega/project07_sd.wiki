@@ -38,7 +38,29 @@ Uma assinatura eletrônica deve ser dependente da mensagem **E** do signatário.
 
 ### Exemplo prático
 
-Como o usuário Foo poderia enviar a Bar uma mensagem "assinada" $M$ em um sistema criptográfico de chave pública? Ele primeiro calcula sua "assinatura" S para a mensagem M usando I)a: S = D~(M). (Decifrar uma mensagem não cifrada "faz sentido" pela propriedade (d) de um sistema criptográfico de chave pública: cada mensagem é o texto cifrado para alguma outra mensagem.) Ele então criptografa S usando EA (para privacidade) e envia o resultado EA(S) para Bar. Ele não precisa enviar M também; pode ser calculado a partir de S. Bar primeiro descriptografa o texto cifrado com DA para obter S. Ela sabe quem é o suposto remetente da assinatura (neste caso, Foo); isso pode ser fornecido, se necessário, em texto simples anexado a S. Ela então extrai a mensagem com o procedimento de criptografia do remetente, neste caso F-u (disponível no arquivo público): M= F~(S). Ela agora possui um par mensagem-assinatura (M, S) com propriedades semelhantes às de um documento em papel assinado. Foo não pode mais tarde negar ter enviado esta mensagem a Bar, já que ninguém mais poderia ter criado S = DB (M). Bar pode convencer um "juiz" de que Eu(S) = M, então ela tem a prova de que Foo assinou o documento. Claramente, Bar não pode modificar M para uma versão diferente de M', pois então ela teria que criar a assinatura correspondente S' = I~(M') também. Portanto, Bar recebeu uma mensagem "assinada" por Foo, que ela pode "provar" que ele enviou, mas que ela não pode modificar. (Também não pode falsificar a assinatura dele para qualquer outra mensagem.)
+Como o usuário Foo poderia enviar a Bar uma mensagem "assinada" $M$ em um sistema criptográfico de chave pública? 
+
+* Ele primeiro calcula sua "assinatura" $S$ para a mensagem $M$ usando 
+
+  * $S = D_{B}(M)$
+
+* Ele então criptografa $S$ usando $E_{A}$ (por privacidade) e envia o resultado $E_{A}(S)$ para Bar. Ele não precisa enviar $M$ também; pode ser calculado a partir de $S$. 
+
+* Bar primeiro descriptografa o texto cifrado com $D_{A}$ para obter $S$. Ela sabe quem é o suposto remetente da assinatura (neste caso, Foo); isso pode ser fornecido, se necessário, em texto simples anexado a $S$.
+
+* Ela, então, extrai a mensagem com o procedimento de criptografia do remetente, neste caso $E_{B}$ (disponível no arquivo público): 
+
+  * $M = E_{B}(S)$
+
+* Ela agora possui um par mensagem-assinatura $(M, S)$ com propriedades semelhantes às de um documento em papel assinado. 
+
+* Foo não pode mais tarde negar ter enviado esta mensagem a Bar, já que ninguém mais poderia ter criado $S = D_{B}(M)$.
+
+*  Bar pode convencer um "juiz" de que $E_{B}(S) = M$, então ela tem a prova de que Foo assinou o documento. 
+
+* Claramente, Bar não pode modificar M para uma versão diferente $M'$, pois então ela teria que criar a assinatura correspondente $S' = D_{B}(M')$ também. 
+
+* Portanto, Bar recebeu uma mensagem "assinada" por Foo, que ela pode "provar" que ele enviou, mas que ela não pode modificar.
 
 # Referências bibliográficas
 
