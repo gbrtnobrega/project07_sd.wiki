@@ -13,10 +13,10 @@ Os algoritmos anteriores ao RSA, como o NBS (National Bureau of Standards), para
 
 * Esses procedimentos têm as quatro propriedades a seguir: 
 
-  * (a) Decifrar a forma cifrada de uma mensagem $M$ produz $M$. Formalmente, $D(E(M)) = 0$. **(1)**
+  * (a) Decifrar a forma cifrada de uma mensagem $M$ produz $M$. Formalmente, $D(E(M)) = 0$.
   * (b) Tanto $E$ quanto $D$ são fáceis de calcular.
   * (c) Ao revelar publicamente $E$, o usuário não revela uma maneira fácil de calcular $D$. Isso significa que, na prática, apenas ele pode descriptografar mensagens criptografadas com $E$ ou calcular $D$ com eficiência.
-  * (d) Se uma mensagem $M$ é primeiro decifrada e depois cifrada, $M$ é o resultado. Formalmente, $E(D(M)) = M$. **(2)**
+  * (d) Se uma mensagem $M$ é primeiro decifrada e depois cifrada, $M$ é o resultado. Formalmente, $E(D(M)) = M$.
 
 Um procedimento de criptografia (ou descriptografia) geralmente consiste em um método geral e uma chave de criptografia. O método geral, sob o controle da chave, cifra uma mensagem M para obter a forma cifrada da mensagem, chamada de texto cifrado $C$. Todos podem usar o mesmo método geral; a segurança de um determinado procedimento dependerá da segurança da chave. Revelar um algoritmo de criptografia significa revelar a chave.
 
