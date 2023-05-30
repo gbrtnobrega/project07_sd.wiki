@@ -2,7 +2,7 @@
 
 Em fevereiro de 1978, os cientistas da computação Ron **R**ivest, Adi **S**hamir e Leonard **A**dleman apresentaram um novo algoritmo de criptografia que tinha o intuito de substituir os métodos de criptografia existentes, com fortes implicações em, mas que não se restringem a, sistemas de correio eletrônico (ainda em sua infância, à época) e de transferência de fundos eletrônicos.
 
-Os algoritmos anteriores ao RSA, como o NBS (National Bureau of Standards), para serem usados em comunicações privadas, tinham a necessidade de uma outra transação privada, necessária para distribuir as chaves de criptografia e descriptografia correspondentes ao remetente e ao destinatário, respectivamente. Nestes algoritmos, um mensageiro privado é usado para transportar essa chave do remetente ao destinatário. O RSA, sendo um sistema criptográfico de chave pública, ```elimina por completo a necessidade de mensageiros privados```, como é mencionado no próprio artigo - "uma criptografia de chave pública". o que viabiliza um sistema de correio eletrônico rápido e barato.
+Os algoritmos anteriores ao RSA, como o NBS (National Bureau of Standards), para serem usados em comunicações privadas, tinham a necessidade de uma outra transação privada, necessária para distribuir as chaves de criptografia e descriptografia correspondentes ao remetente e ao destinatário, respectivamente. Nestes algoritmos, um mensageiro privado é usado para transportar essa chave do remetente ao destinatário. O RSA, sendo uma criptografia de chave pública, ```elimina por completo a necessidade de mensageiros privados```, como é mencionado no próprio artigo - "uma criptografia de chave pública". o que viabiliza um sistema de correio eletrônico rápido e barato.
 
 ## Como funciona
 
@@ -13,10 +13,10 @@ Os algoritmos anteriores ao RSA, como o NBS (National Bureau of Standards), para
 
 * Esses procedimentos têm as quatro propriedades a seguir: 
 
-  * (a) Decifrar a forma cifrada de uma mensagem $M$ produz $M$. Formalmente, $D(E(M)) = 0$ . (I) 
+  * (a) Decifrar a forma cifrada de uma mensagem $M$ produz $M$. Formalmente, $D(E(M)) = 0$. **(1)**
   * (b) Tanto $E$ quanto $D$ são fáceis de calcular.
   * (c) Ao revelar publicamente $E$, o usuário não revela uma maneira fácil de calcular $D$. Isso significa que, na prática, apenas ele pode descriptografar mensagens criptografadas com $E$ ou calcular $D$ com eficiência.
-  * (d) Se uma mensagem $M$ é primeiro decifrada e depois cifrada, $M$ é o resultado. Formalmente, $E(D(M)) = M$. (2)
+  * (d) Se uma mensagem $M$ é primeiro decifrada e depois cifrada, $M$ é o resultado. Formalmente, $E(D(M)) = M$. **(2)**
 
 Um procedimento de criptografia (ou descriptografia) geralmente consiste em um método geral e uma chave de criptografia. O método geral, sob o controle da chave, cifra uma mensagem M para obter a forma cifrada da mensagem, chamada de texto cifrado $C$. Todos podem usar o mesmo método geral; a segurança de um determinado procedimento dependerá da segurança da chave. Revelar um algoritmo de criptografia significa revelar a chave.
 
@@ -38,7 +38,7 @@ Uma assinatura eletrônica deve ser dependente da mensagem **E** do signatário.
 
 ### Exemplo prático
 
-Como o usuário Foo poderia enviar a Bar uma mensagem "assinada" $M$ em um sistema criptográfico de chave pública? 
+Como o usuário Foo poderia enviar a Bar uma mensagem "assinada" $M$ usando criptografia de chave pública? 
 
 * Ele primeiro calcula sua "assinatura" $S$ para a mensagem $M$ usando 
 
@@ -56,11 +56,15 @@ Como o usuário Foo poderia enviar a Bar uma mensagem "assinada" $M$ em um siste
 
 * Foo não pode mais tarde negar ter enviado esta mensagem a Bar, já que ninguém mais poderia ter criado $S = D_{B}(M)$.
 
-*  Bar pode convencer um "juiz" de que $E_{B}(S) = M$, então ela tem a prova de que Foo assinou o documento. 
+* Bar pode convencer um "juiz" de que $E_{B}(S) = M$, então ela tem a prova de que Foo assinou o documento. 
 
 * Claramente, Bar não pode modificar M para uma versão diferente $M'$, pois então ela teria que criar a assinatura correspondente $S' = D_{B}(M')$ também. 
 
 * Portanto, Bar recebeu uma mensagem "assinada" por Foo, que ela pode "provar" que ele enviou, mas que ela não pode modificar.
+
+## Método de criptografia (e descriptografia)
+
+
 
 # Referências bibliográficas
 
