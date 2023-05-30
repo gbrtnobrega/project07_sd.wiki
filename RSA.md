@@ -83,7 +83,7 @@ Para criptografar uma mensagem M com o método RSA, usando a chave de criptograf
 
 * Constatamos que a criptografia não aumenta o tamanho de uma mensagem; tanto a mensagem quanto o texto cifrado são inteiros no intervalo de $0$ a $n - 1$. A chave de criptografia é, portanto, o par de inteiros positivos $(e, n)$. 
 
-* Da mesma forma, a chave de descriptografia é o par de inteiros positivos $(d, n)$. Cada usuário torna sua chave de criptografia pública e mantém privada a chave de descriptografia correspondente. (Esses números inteiros devem ser devidamente subscritos como em $n_{A}$, $e_{A}$ e $d_{A}$, pois cada usuário tem seu próprio conjunto. Para fins de simplificação, consideraremos apenas um conjunto típico e omitiremos os subscritos.) 
+* Da mesma forma, a chave de descriptografia é o par de inteiros positivos $(d, n)$. Cada usuário torna sua chave de criptografia pública e mantém privada a chave de descriptografia correspondente.
 
 ### Caso escolha o método RSA, como você deve escolher suas chaves de criptografia e descriptografia? 
 
