@@ -73,3 +73,5 @@ Escolhemos a maior palavra da língua portuguesa para demonstrar o algoritmo rod
 ## Resultado:
 
 ![Resultado final](https://github.com/Teclaf25/project07_sd/blob/main/assets/func08.png)
+
+Note que a mensagem cifrada é "lixo" aos olhos.  Os caracteres completamente estranhos e embaralhados fazem parte da codificação UTF-8.
