@@ -38,13 +38,21 @@ Este algoritmo funciona da seguinte maneira:
 
 * Se $r_{n}$ não for zero, divida $r_{n-1}$ por $r_{n}$ e obtenha o resto $r_{n+1}$. Se $r_{n+1}$ for zero, o MDC entre $a$ e $b$ é $r_{n}$.
 
-### Função modInverse(e, phi) - Inverso multiplicativo
+### Função modInverse(e, phi) - Inverso multiplicativo, com o Algoritmo de Euclides Estendido
 
 ![Função modInverse(e, phi)](https://github.com/Teclaf25/project07_sd/blob/main/assets/func03.png)
+
+Uma extensão do algoritmo de Euclides. Além de computar o m.d.c. de dois números, ele também calcula os coeficientes da identidade de Bézout: dois inteiros $x$ e $y$ de tal forma que...
+
+$ax + by = mdc(a,b)$
 
 ### Função generateRSAKeys() - Geração das chaves pública e privada R.S.A.
 
 ![Função generateRSAKeys()](https://github.com/Teclaf25/project07_sd/blob/main/assets/func04.png)
+
+Gera chaves R.S.A. a partir de dois números primos entre $100$ e $150$.
+
+> Observação: o ideal é utilizar números primos com muitos dígitos, na casa das centenas, ou até mais. Implementamos valores baixos por questões de otimização e para mostrar o código rodando, com certeza não é porque não conseguimos desbugar esse código à tempo da apresentação
 
 ### Função encrypt(message, publicKey) - Criptografando a mensagem...
 
@@ -57,3 +65,7 @@ Este algoritmo funciona da seguinte maneira:
 ### Função main() --- Hora de rodar
 
 ![Função main()](https://github.com/Teclaf25/project07_sd/blob/main/assets/func07.png)
+
+### Resultado:
+
+![Resultado final](https://github.com/Teclaf25/project07_sd/blob/main/assets/func08.png)
