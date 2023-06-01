@@ -52,7 +52,7 @@ $ax + by = mdc(a,b)$
 
 Gera chaves R.S.A. a partir de dois números primos entre $100$ e $150$.
 
-> Observação: o ideal é utilizar números primos com muitos dígitos, na casa das centenas, ou até mais. Implementamos valores baixos por questões de otimização e para mostrar o código rodando, com certeza não é porque não conseguimos desbugar esse código à tempo da apresentação
+> Observação: o ideal é utilizar números primos com muitos dígitos, na casa das centenas, ou até mais. Implementamos valores baixos por questões de otimização e para mostrar o código rodando.
 
 ### Função encrypt(message, publicKey) - Criptografando a mensagem...
 
@@ -62,9 +62,13 @@ Gera chaves R.S.A. a partir de dois números primos entre $100$ e $150$.
 
 ![Função decrypt(encryptedMessage, privateKey)](https://github.com/Teclaf25/project07_sd/blob/main/assets/func06.png)
 
+Nas duas funções acima, note o uso de BigInt. Este tipo é feito especificamente para permitir operações com números extremamente grandes, acima de $2^{53}-1$, o limite do tipo `Number`.
+
 ### Função main() --- Hora de rodar
 
 ![Função main()](https://github.com/Teclaf25/project07_sd/blob/main/assets/func07.png)
+
+Escolhemos a maior palavra da língua portuguesa para demonstrar o algoritmo rodando.
 
 ### Resultado:
 
