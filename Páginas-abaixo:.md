@@ -1,1 +1,0 @@
-Use a guia lateral para navegar pelas páginas.
