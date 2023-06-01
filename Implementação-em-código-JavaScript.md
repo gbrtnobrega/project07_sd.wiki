@@ -70,6 +70,6 @@ Nas duas funções acima, note o uso de BigInt. Este tipo é feito especificamen
 
 Escolhemos a maior palavra da língua portuguesa para demonstrar o algoritmo rodando.
 
-### Resultado:
+## Resultado:
 
 ![Resultado final](https://github.com/Teclaf25/project07_sd/blob/main/assets/func08.png)
